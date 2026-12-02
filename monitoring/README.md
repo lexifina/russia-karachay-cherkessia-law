@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Karachay-Cherkess Republic only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-01 05:32 UTC, Karachay-Cherkess Republic: Official Internet Portal of Legal Information (region09): 9 addresses read; 1 added, 0 changed, 0 removed; changes found; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-02 05:31 UTC, Karachay-Cherkess Republic: Official Internet Portal of Legal Information (region09): 9 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Karachay-Cherkess Republic: Official Internet Portal of Legal Information (region09)](http://publication.pravo.gov.ru/documents/block/region09) | `zakony-<year>/` | daily | 2026-12-01 05:32 UTC | changes found | watched |
+| [Karachay-Cherkess Republic: Official Internet Portal of Legal Information (region09)](http://publication.pravo.gov.ru/documents/block/region09) | `zakony-<year>/` | daily | 2026-12-02 05:31 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 05:31](checks/2026-12.md#ru-pravo-karachay-cherkessia-20261202t053113z) | pravo-karachay-cherkessia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-12-01 05:31](checks/2026-12.md#ru-pravo-karachay-cherkessia-20261201t053120z) | pravo-karachay-cherkessia | 9 | 1 | 0 | 0 | 0 (0) | changes found | [2](https://github.com/lexifina/russia-karachay-cherkessia-law/compare/84a6a934d004...fadf1a829171) |
 | [2026-11-30 05:26](checks/2026-11.md#ru-pravo-karachay-cherkessia-20261130t052635z) | pravo-karachay-cherkessia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-29 05:27](checks/2026-11.md#ru-pravo-karachay-cherkessia-20261129t052721z) | pravo-karachay-cherkessia | 9 | 0 | 0 | 0 | 0 (0) | no change | — |
