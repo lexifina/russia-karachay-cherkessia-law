@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:14:40Z",
+ "generated": "2026-12-05T06:33:00Z",
  "latest": {
   "pravo-karachay-cherkessia|russia/karachay-cherkessia/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1164,
     "source_in_scope": 1164
    },
-   "check_id": "ru-pravo-karachay-cherkessia-20261204T052753Z",
+   "check_id": "ru-pravo-karachay-cherkessia-20261205T054043Z",
    "commits": null,
    "corpus": "russia/karachay-cherkessia/acts",
    "error": null,
-   "finished": "2026-12-04T05:28:24Z",
+   "finished": "2026-12-05T05:41:20Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region09: 1164 law-type documents listed (every page read); 1164 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1164 law-type documents in block region09; newest published 2026-11-30",
    "source": "pravo-karachay-cherkessia",
-   "started": "2026-12-04T05:27:53Z",
+   "started": "2026-12-05T05:40:43Z",
    "unexplained": 0,
    "update": {
     "parts": []
