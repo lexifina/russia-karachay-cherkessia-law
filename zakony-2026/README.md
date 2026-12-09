@@ -1,6 +1,6 @@
 # Karachay-Cherkess Republic: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 12 versions, from 2026-03-18 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region09>
+Законы 2026 · 13 versions, from 2026-03-18 (latest in force: 2026-12-08) · <http://publication.pravo.gov.ru/documents/block/region09>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -74,5 +74,15 @@
 | Закон № 70-РЗ | [70-rz.md](70-rz.md) | 1 | 2026-11-10 |
 | Закон № 71-РЗ | [71-rz.md](71-rz.md) | 1 | 2026-11-10 |
 | Закон № 72-РЗ | [72-rz.md](72-rz.md) | 1 | 2026-11-30 |
+| Закон № 73-РЗ | [73-rz.md](73-rz.md) | 1 | 2026-12-08 |
+| Закон № 74-РЗ | [74-rz.md](74-rz.md) | 1 | 2026-12-08 |
+| Закон № 75-РЗ | [75-rz.md](75-rz.md) | 1 | 2026-12-08 |
+| Закон № 76-РЗ | [76-rz.md](76-rz.md) | 1 | 2026-12-08 |
+| Закон № 77-РЗ | [77-rz.md](77-rz.md) | 1 | 2026-12-08 |
+| Закон № 78-РЗ | [78-rz.md](78-rz.md) | 1 | 2026-12-08 |
+| Закон № 79-РЗ | [79-rz.md](79-rz.md) | 1 | 2026-12-08 |
 | Закон № 8-РЗ | [8-rz.md](8-rz.md) | 0 |  |
+| Закон № 80-РЗ | [80-rz.md](80-rz.md) | 1 | 2026-12-08 |
+| Закон № 81-РЗ | [81-rz.md](81-rz.md) | 1 | 2026-12-08 |
+| Закон № 82-РЗ | [82-rz.md](82-rz.md) | 1 | 2026-12-08 |
 | Закон № 9-РЗ | [9-rz.md](9-rz.md) | 0 |  |
