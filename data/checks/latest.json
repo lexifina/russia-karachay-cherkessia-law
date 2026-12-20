@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:09:01Z",
+ "generated": "2026-12-20T16:52:40Z",
  "latest": {
   "pravo-karachay-cherkessia|russia/karachay-cherkessia/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-karachay-cherkessia-20261219T150454Z",
+   "check_id": "ru-pravo-karachay-cherkessia-20261220T164903Z",
    "commits": null,
    "corpus": "russia/karachay-cherkessia/acts",
    "error": "RuntimeError: russia-karachay-cherkessia-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:04:56Z",
+   "finished": "2026-12-20T16:49:05Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-karachay-cherkessia",
-   "started": "2026-12-19T15:04:54Z",
+   "started": "2026-12-20T16:49:03Z",
    "unexplained": 0,
    "verify": null
   }
