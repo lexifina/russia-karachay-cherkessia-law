@@ -1807,12 +1807,21 @@
     },
     {
      "from": "2026-12-08",
-     "to": null,
-     "status": "as captured",
+     "to": "2026-12-29",
+     "status": "replaced",
      "text_as_of": null,
      "units": 82,
      "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region09",
      "sha256": "536b2668f8308d882c41d07ef87864663d803a03042ddab51a1ef0ebb0ebf7bd"
+    },
+    {
+     "from": "2026-12-30",
+     "to": null,
+     "status": "as captured",
+     "text_as_of": null,
+     "units": 97,
+     "source_url": "http://publication.pravo.gov.ru/api/Documents?Block=region09",
+     "sha256": "708e795fbe31d96c8377216e505c67522c8339a8d668fb8c135800d0cab64043"
     }
    ]
   }
